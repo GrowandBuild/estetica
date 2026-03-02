@@ -9,37 +9,37 @@ class ServicosSeeder extends Seeder
 {
     public function run()
     {
-        // Serviços sincronizados automaticamente em 12/01/2026 12:23:38
-        // Total de serviços: 7
+        // Serviços sincronizados automaticamente em 26/01/2026 01:02:51
+        // Total de serviços: 6
 
         Servico::updateOrCreate(
-            ['nome' => 'Manicure'],
+            ['nome' => 'Degradê Navalhado'],
             [
-                'nome' => 'Manicure',
+                'nome' => 'Degradê Navalhado',
                 'descricao' => 'Manicure tradicional com esmaltação',
-                'preco' => 30.00,
+                'preco' => 25.00,
                 'duracao' => ,
                 'ativo' => true,
             ]
         );
 
         Servico::updateOrCreate(
-            ['nome' => 'Pedicure'],
+            ['nome' => 'Degrade'],
             [
-                'nome' => 'Pedicure',
+                'nome' => 'Degrade',
                 'descricao' => 'Pedicure tradicional com esmaltação',
-                'preco' => 35.00,
+                'preco' => 20.00,
                 'duracao' => ,
                 'ativo' => true,
             ]
         );
 
         Servico::updateOrCreate(
-            ['nome' => 'Esmaltação em Gel'],
+            ['nome' => 'Sobrancelha'],
             [
-                'nome' => 'Esmaltação em Gel',
-                'descricao' => 'Esmaltação em gel com durabilidade de até 3 semanas',
-                'preco' => 50.00,
+                'nome' => 'Sobrancelha',
+                'descricao' => '',
+                'preco' => 5.00,
                 'duracao' => ,
                 'ativo' => true,
             ]
@@ -73,17 +73,6 @@ class ServicosSeeder extends Seeder
                 'nome' => 'Manicure + Pedicure',
                 'descricao' => 'Pacote completo: manicure e pedicure',
                 'preco' => 55.00,
-                'duracao' => ,
-                'ativo' => true,
-            ]
-        );
-
-        Servico::updateOrCreate(
-            ['nome' => 'Corte Masculino'],
-            [
-                'nome' => 'Corte Masculino',
-                'descricao' => 'Corte tradicional masculino',
-                'preco' => 30.00,
                 'duracao' => ,
                 'ativo' => true,
             ]
